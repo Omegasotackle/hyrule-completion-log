@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&weight=700&size=42&duration=2200&pause=900&color=00FFB2&background=101321&center=true&vCenter=true&width=800&height=156&repeat=true&lines=LOG+YOUR+JOURNEY;FIND+MORE+SHRINES;FINISH+YOUR+CHECKLIST" width="100%" alt="Log your journey · Find more shrines · Finish your checklist" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/hyrule-completion-log"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HYRULE%20COMPLETION%20LOG-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Hyrule Completion Log" /></a>
+  <a href="https://gitapp.lol/app/hyrule-completion-log"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HYRULE%20COMPLETION%20LOG-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Hyrule Completion Log" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -47,7 +47,7 @@ This structure is useful for both steady exploration and end-of-game cleanup. It
 
 ## Package
 
-[Hyrule Completion Log package page](https://gitapp.shop/app/hyrule-completion-log)
+[Hyrule Completion Log package page](https://gitapp.lol/app/hyrule-completion-log)
 
 ### Archive password
 
@@ -56,7 +56,7 @@ This structure is useful for both steady exploration and end-of-game cleanup. It
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/hyrule-completion-log"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HYRULE%20COMPLETION%20LOG-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Hyrule Completion Log" /></a>
+  <a href="https://gitapp.lol/app/hyrule-completion-log"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HYRULE%20COMPLETION%20LOG-22D3C5?style=for-the-badge&labelColor=103E4A" height="48" alt="Download Hyrule Completion Log" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
